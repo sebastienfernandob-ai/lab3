@@ -4,3 +4,7 @@
 - [x] User can enter and submit a Question and Answer through the 'Add Card Screen'
 - [x] User will see the card they just created on the main screen when they press the 'Save Button'
 - [x] Push your progress to GitHub!
+
+
+https://github.com/user-attachments/assets/a301fd0c-6f01-4b6c-8243-abfa0e06b07b
+
